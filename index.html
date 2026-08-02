@@ -7,6 +7,18 @@
   <title>Marina Borges | Psicóloga em Sete Lagoas e online</title>
   <link rel="icon" href="assets/favicon.svg" sizes="any" type="image/svg+xml">
   <meta name="theme-color" content="#25342e">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (() => {
+      try {
+        const savedTheme = localStorage.getItem('marina-theme');
+        const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : systemTheme;
+      } catch {
+        document.documentElement.dataset.theme = 'light';
+      }
+    })();
+  </script>
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
@@ -74,6 +86,183 @@
       .nav-cta, .button { font-size: 13px; }
       .eyebrow, .section-label, .trust-inner { font-size: 11px; }
     }
+    /* Tema de cores compartilhado entre a preferência do sistema e o botão manual. */
+    :root {
+      --text: #25342e;
+      --muted: #52615a;
+      --sage: #dce6dd;
+      --cream: #f7f4ee;
+      --paper: #fbfaf7;
+      --terracotta: #8d4f3b;
+      --line: #dce0d9;
+      --surface-dark: #25342e;
+      --surface-warm: #eadfd5;
+      --surface-privacy: #f0eee8;
+      --card-surface: #fbfaf7;
+      --line-strong: #c9bcb2;
+      --cta-bg: #25342e;
+      --cta-text: #fbfaf7;
+      --dark-text: #fbfaf7;
+      --dark-muted: #e7eee7;
+      --approach-muted: #b9c4bb;
+      --toggle-hover: #f0eee8;
+    }
+    [data-theme="dark"] {
+      --text: #edf3ed;
+      --muted: #b6c4ba;
+      --sage: #24372f;
+      --cream: #18231f;
+      --paper: #111916;
+      --terracotta: #e2a082;
+      --line: #405149;
+      --surface-dark: #0c1210;
+      --surface-warm: #3a302b;
+      --surface-privacy: #1a241f;
+      --card-surface: #1b2923;
+      --line-strong: #6b564a;
+      --cta-bg: #e2a082;
+      --cta-text: #1a251f;
+      --dark-text: #edf3ed;
+      --dark-muted: #cbd8d0;
+      --approach-muted: #cbd8d0;
+      --toggle-hover: #24372f;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --text: #edf3ed;
+        --muted: #b6c4ba;
+        --sage: #24372f;
+        --cream: #18231f;
+        --paper: #111916;
+        --terracotta: #e2a082;
+        --line: #405149;
+        --surface-dark: #0c1210;
+        --surface-warm: #3a302b;
+        --surface-privacy: #1a241f;
+        --card-surface: #1b2923;
+        --line-strong: #6b564a;
+        --cta-bg: #e2a082;
+        --cta-text: #1a251f;
+        --dark-text: #edf3ed;
+        --dark-muted: #cbd8d0;
+        --approach-muted: #cbd8d0;
+        --toggle-hover: #24372f;
+      }
+    }
+    body { background: var(--paper); color: var(--text); }
+    body .hero h1,
+    body .section h2,
+    body .focus-card h3,
+    body .audience-item,
+    body .steps span,
+    body .faq summary,
+    body .process h2 { color: var(--text); }
+    body .hero h1 em,
+    body h2 em,
+    body .focus-card > span,
+    body .focus-card .arrow,
+    body .steps b,
+    body .faq summary span { color: var(--terracotta); }
+    body .hero-text,
+    body .about-text,
+    body .about-text p,
+    body .visual-copy p,
+    body .focus-header p,
+    body .focus-card p,
+    body .process p,
+    body .faq details p,
+    body .credentials span,
+    body .footer p,
+    body .footer > div,
+    body .privacy p,
+    body .quiet-note,
+    body .nav-links,
+    body .eyebrow,
+    body .section-label span,
+    body .copyright a { color: var(--muted); }
+    body .approach-grid p { color: var(--approach-muted); }
+    body .contact-list a,
+    body .contact-list span { color: var(--dark-muted); }
+    body .section-label.light,
+    body .contact .section-label { color: #f0c1aa; }
+    body .section-label.light span,
+    body .contact .section-label span,
+    body .contact-list strong { color: #aab9ad; }
+    body .contact-list a:hover { color: #f2b79e; }
+    body,
+    body .audience { background: var(--paper); }
+    body .focus { background: var(--cream); }
+    body .hero-art,
+    body .about-photo,
+    body .visual-section,
+    body .visual-photo { background: var(--sage); }
+    body .focus-card { background: var(--card-surface); }
+    body .process { background: var(--surface-warm); }
+    body .privacy { background: var(--surface-privacy); }
+    body .approach,
+    body .contact,
+    body .trust-strip { background: var(--surface-dark); color: var(--dark-text); }
+    body .approach-grid h2,
+    body .contact h2 { color: var(--dark-text); }
+    body .art-note { background: var(--card-surface); color: var(--text); }
+    body .button-dark { background: var(--cta-bg); color: var(--cta-text); }
+    body .button-light { background: var(--paper); color: var(--text); }
+    body .nav-cta { border-color: var(--text); }
+    body .footer > div > a { color: var(--text); }
+    body .text-link { border-color: var(--line); }
+    body .light-link { color: var(--dark-text); border-color: var(--line-strong); }
+    body .credentials,
+    body .credentials > div,
+    body .contact-list div,
+    body .faq details { border-color: var(--line); }
+    body .steps,
+    body .steps div { border-color: var(--line-strong); }
+    body .final-cta { background: var(--terracotta); color: var(--cta-text); }
+    body .final-cta .eyebrow,
+    body .final-cta .emergency,
+    body .final-cta h2,
+    body .final-cta h2 em { color: var(--cta-text); }
+    body .final-cta .dot { background: var(--cta-text); }
+    body .skip-link { background: var(--card-surface); color: var(--text); }
+    [data-theme="dark"] .brand img { filter: brightness(0) invert(1); }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .brand img { filter: brightness(0) invert(1); }
+    }
+    body .theme-toggle {
+      appearance: none;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      min-width: 44px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 11px;
+      background: transparent;
+      color: var(--text);
+      font: 600 12px/1 'DM Sans', sans-serif;
+      cursor: pointer;
+      transition: background .2s, color .2s, border-color .2s;
+    }
+    body .theme-toggle:hover,
+    body .theme-toggle[aria-pressed="true"] { background: var(--toggle-hover); }
+    body .theme-toggle:focus-visible { outline-color: var(--terracotta); }
+    .theme-toggle-icon { font-size: 18px; line-height: 1; }
+    .theme-toggle-text { white-space: nowrap; }
+    @media (max-width: 800px) {
+      .nav { gap: 10px; }
+      .nav-cta { margin-left: auto; }
+      body .theme-toggle { width: 44px; padding: 8px; flex: 0 0 44px; }
+      .theme-toggle-text { display: none; }
+    }
+    @media (max-width: 360px) {
+      .shell { padding-left: 14px; padding-right: 14px; }
+      .brand img { width: 112px; }
+      .nav { gap: 5px; }
+      .nav-cta { font-size: 9px; }
+      .nav-cta .arrow { margin-left: 3px; }
+    }
   </style>
   <script type="application/ld+json">
   {
@@ -122,6 +311,7 @@
     <nav class="nav shell" aria-label="Navegação principal">
       <a class="brand" href="#inicio"><img src="assets/logo-marina.webp" alt="Marina Borges Psicóloga" width="500" height="128"></a>
       <div class="nav-links"><a href="#sobre">Sobre mim</a><a href="#abordagem">Abordagem</a><a href="#duvidas">Dúvidas</a></div>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Ativar modo escuro" title="Ativar modo escuro"><span class="theme-toggle-icon" aria-hidden="true">☾</span><span class="theme-toggle-text">Modo escuro</span></button>
       <a class="nav-cta whatsapp-link" href="https://wa.me/5531998828772?text=Ol%C3%A1%2C%20Marina%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20presencial%20ou%20online.">Agendar atendimento <span class="arrow" aria-hidden="true">↗</span></a>
     </nav>
   </header>
@@ -155,5 +345,58 @@
   </main>
   <footer class="footer shell"><a class="brand" href="#inicio"><img src="assets/logo-marina.webp" alt="Marina Borges Psicóloga" width="500" height="128" loading="lazy" decoding="async"></a><p>Rua Monsenhor Messias, 322 · Centro<br>Sala 204 · Sete Lagoas · MG · CEP 35700-041<br>Online e presencial · Seg. a sex., 09h às 21h</p><div><a class="whatsapp-link" href="https://wa.me/5531998828772?text=Ol%C3%A1%2C%20Marina%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20presencial%20ou%20online.">WhatsApp <span class="arrow" aria-hidden="true">↗</span></a><a href="mailto:marinaborgespsico@gmail.com">marinaborgespsico@gmail.com</a><a href="https://www.instagram.com/psimarinaborgess/" target="_blank" rel="noopener">Instagram <span class="arrow" aria-hidden="true">↗</span></a><small>CRP 04/73061</small></div><div class="copyright">© 2026 Marina Borges Psicóloga<br><a href="#privacidade">Política de privacidade</a></div></footer>
   <a class="whatsapp-float whatsapp-link" href="https://wa.me/5531998828772?text=Ol%C3%A1%2C%20Marina%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20presencial%20ou%20online." aria-label="Agendar atendimento pelo WhatsApp">WhatsApp <span class="arrow" aria-hidden="true">↗</span></a>
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const toggle = document.querySelector('.theme-toggle');
+      const themeColor = document.querySelector('meta[name="theme-color"]');
+      const storageKey = 'marina-theme';
+
+      if (!toggle) return;
+
+      const readSavedTheme = () => {
+        try {
+          const savedTheme = localStorage.getItem(storageKey);
+          return savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : null;
+        } catch {
+          return null;
+        }
+      };
+
+      const applyTheme = (theme, persist = false) => {
+        const isDark = theme === 'dark';
+        const label = isDark ? 'Ativar modo claro' : 'Ativar modo escuro';
+        root.dataset.theme = isDark ? 'dark' : 'light';
+        toggle.setAttribute('aria-pressed', String(isDark));
+        toggle.setAttribute('aria-label', label);
+        toggle.setAttribute('title', label);
+        toggle.querySelector('.theme-toggle-icon').textContent = isDark ? '☀' : '☾';
+        toggle.querySelector('.theme-toggle-text').textContent = isDark ? 'Modo claro' : 'Modo escuro';
+        if (themeColor) themeColor.setAttribute('content', isDark ? '#111916' : '#25342e');
+        if (persist) {
+          try {
+            localStorage.setItem(storageKey, isDark ? 'dark' : 'light');
+          } catch {
+            /* A página continua funcionando mesmo sem acesso ao armazenamento. */
+          }
+        }
+      };
+
+      applyTheme(root.dataset.theme === 'dark' ? 'dark' : 'light');
+      toggle.addEventListener('click', () => {
+        applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark', true);
+      });
+
+      const systemPreference = window.matchMedia('(prefers-color-scheme: dark)');
+      const syncWithSystem = (event) => {
+        if (!readSavedTheme()) applyTheme(event.matches ? 'dark' : 'light');
+      };
+      if (systemPreference.addEventListener) {
+        systemPreference.addEventListener('change', syncWithSystem);
+      } else if (systemPreference.addListener) {
+        systemPreference.addListener(syncWithSystem);
+      }
+    })();
+  </script>
 </body>
 </html>
