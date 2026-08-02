@@ -3,10 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Atendimento psicológico presencial em Sete Lagoas e online, com acolhimento, escuta ativa e respeito à sua história.">
+  <meta name="description" content="Atendimento psicológico com Marina Borges em Sete Lagoas e online. Um espaço acolhedor, com escuta ativa e sigilo, para cuidar da saúde mental com respeito.">
   <title>Marina Borges | Psicóloga em Sete Lagoas e online</title>
   <link rel="icon" href="assets/favicon.svg" sizes="any" type="image/svg+xml">
   <meta name="theme-color" content="#25342e">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Marina Borges | Psicóloga em Sete Lagoas e online">
+  <meta property="og:description" content="Atendimento psicológico com Marina Borges em Sete Lagoas e online, com escuta ativa, sigilo e respeito.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Marina Borges | Psicóloga em Sete Lagoas e online">
+  <meta name="twitter:description" content="Atendimento psicológico em Sete Lagoas e online, com escuta ativa, sigilo e respeito.">
+  <link rel="preload" href="assets/marina-atendimento.webp" as="image" fetchpriority="high" imagesrcset="assets/marina-atendimento-640.webp 640w, assets/marina-atendimento.webp 1024w" imagesizes="(max-width: 800px) 100vw, 48vw">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
@@ -41,7 +50,23 @@
     .footer small { font-size: 12px; }
     .privacy p { font-size: 15px; line-height: 1.75; color: #52615a; }
     .whatsapp-float { font-size: 14px; }
-    @media (max-width: 800px) {
+      :root { --muted: #52615a; --terracotta: #8d4f3b; }
+      a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #183b31; outline-offset: 4px; box-shadow: 0 0 0 5px var(--paper); }
+      .section-label.light, .contact .section-label { color: #f0c1aa; }
+      .quiet-note, .process p { color: #52615a; }
+      .final-cta .eyebrow, .emergency { color: var(--paper); }
+      .skip-link { position: absolute; z-index: 20; left: 16px; top: 16px; transform: translateY(-180%); background: var(--paper); color: var(--ink); padding: 12px 16px; font-weight: 700; box-shadow: 0 4px 18px #25342e25; transition: transform .2s; }
+      .skip-link:focus-visible { transform: translateY(0); }
+      .nav-cta, .button, .text-link, .light-link, .nav-links a { min-height: 44px; }
+      .nav-cta, .text-link, .light-link { display: inline-flex; align-items: center; }
+      .nav-links a { display: inline-flex; align-items: center; }
+      .faq summary { min-height: 44px; align-items: center; }
+      .privacy h2 { font: 600 14px/1.4 'DM Sans', sans-serif; margin: 0 0 8px; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+      }
+      @media (max-width: 800px) {
       .hero { padding-top: 42px; }
       .hero h1 { font-size: clamp(45px, 12vw, 56px); line-height: 1.12; }
       .hero-text { font-size: 17px; }
@@ -50,49 +75,85 @@
       .eyebrow, .section-label, .trust-inner { font-size: 11px; }
     }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Marina Borges Psicóloga",
+    "provider": {
+      "@type": "Person",
+      "name": "Marina Borges",
+      "jobTitle": "Psicóloga",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "CRP",
+        "value": "04/73061"
+      }
+    },
+    "description": "Atendimento psicológico presencial em Sete Lagoas e online.",
+    "serviceType": "Atendimento psicológico presencial e online",
+    "telephone": "+55 31 99882-8772",
+    "email": "marinaborgespsico@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Monsenhor Messias, 322, Sala 204",
+      "addressLocality": "Sete Lagoas",
+      "addressRegion": "MG",
+      "postalCode": "35700-041",
+      "addressCountry": "BR"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Sete Lagoas"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "21:00"
+    }],
+    "sameAs": ["https://www.instagram.com/psimarinaborgess/"]
+  }
+  </script>
 </head>
 <body>
-  <main>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+  <header class="site-header">
     <nav class="nav shell" aria-label="Navegação principal">
-      <a class="brand" href="#inicio"><img src="assets/logo-marina.webp" alt="Marina Borges Psicóloga"></a>
+      <a class="brand" href="#inicio"><img src="assets/logo-marina.webp" alt="Marina Borges Psicóloga" width="500" height="128"></a>
       <div class="nav-links"><a href="#sobre">Sobre mim</a><a href="#abordagem">Abordagem</a><a href="#duvidas">Dúvidas</a></div>
-      <a class="nav-cta whatsapp-link" href="#">Agendar atendimento <span class="arrow">↗</span></a>
+      <a class="nav-cta whatsapp-link" href="https://wa.me/5531998828772?text=Ol%C3%A1%2C%20Marina%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20presencial%20ou%20online.">Agendar atendimento <span class="arrow" aria-hidden="true">↗</span></a>
     </nav>
+  </header>
+
+  <main id="conteudo">
 
     <section class="hero shell" id="inicio">
-      <div class="hero-copy"><p class="eyebrow"><span class="dot"></span> Psicóloga em Sete Lagoas · Atendimento online</p><h1>Atendimento psicológico para você <em>compreender seu momento</em> e construir novos caminhos.</h1><p class="hero-text">Um espaço seguro, acolhedor e individualizado para cuidar da sua saúde mental, presencialmente ou online.</p><div class="hero-actions"><a class="button button-dark whatsapp-link" href="#">Agendar atendimento pelo WhatsApp <span class="arrow">↗</span></a><a class="text-link" href="#sobre">Conheça meu trabalho <span>↓</span></a></div><p class="quiet-note">CRP 04/73061 <span>·</span> Segunda a sexta, das 09h às 21h</p></div>
-      <div class="hero-art"><img src="assets/marina-atendimento.webp" alt="Marina Borges em seu espaço de atendimento"><div class="art-note"><span>“</span><p>O cuidado começa quando você se permite olhar para si.</p></div></div>
+      <div class="hero-copy"><p class="eyebrow"><span class="dot" aria-hidden="true"></span> Psicóloga em Sete Lagoas · Atendimento online</p><h1>Atendimento psicológico para você <em>compreender seu momento</em> e construir novos caminhos.</h1><p class="hero-text">Um espaço seguro, acolhedor e individualizado para cuidar da sua saúde mental, presencialmente ou online.</p><div class="hero-actions"><a class="button button-dark whatsapp-link" href="https://wa.me/5531998828772?text=Ol%C3%A1%2C%20Marina%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20presencial%20ou%20online.">Agendar atendimento pelo WhatsApp <span class="arrow" aria-hidden="true">↗</span></a><a class="text-link" href="#sobre">Conheça meu trabalho <span aria-hidden="true">↓</span></a></div><p class="quiet-note">CRP 04/73061 <span aria-hidden="true">·</span> Segunda a sexta, das 09h às 21h</p></div>
+      <div class="hero-art"><img src="assets/marina-atendimento.webp" srcset="assets/marina-atendimento-640.webp 640w, assets/marina-atendimento.webp 1024w" sizes="(max-width: 800px) 100vw, 48vw" alt="Marina Borges em seu espaço de atendimento" width="1024" height="1068" fetchpriority="high"><div class="art-note"><span aria-hidden="true">“</span><p>O cuidado começa quando você se permite olhar para si.</p></div></div>
     </section>
-    <div class="trust-strip"><div class="shell trust-inner"><span>Escuta genuína</span><i></i><span>Atendimento individualizado</span><i></i><span>Sigilo profissional</span><i></i><span>Presencial e online</span></div></div>
+    <div class="trust-strip"><div class="shell trust-inner"><span>Escuta genuína</span><i aria-hidden="true"></i><span>Atendimento individualizado</span><i aria-hidden="true"></i><span>Sigilo profissional</span><i aria-hidden="true"></i><span>Presencial e online</span></div></div>
 
-    <section class="section about shell" id="sobre"><div class="section-label">01 <span>Sobre mim</span></div><div class="about-grid"><div><h2>Um caminho feito de presença, escuta e <em>humanidade.</em></h2></div><div class="about-photo"><img src="assets/marina-retrato.webp" alt="Marina Borges, psicóloga"></div><div class="about-text"><p>Olá! Sou Marina Borges, psicóloga, formada pela Faculdade Sete Lagoas — FACSETE e pós-graduada em Psicologia Clínica e em Saúde Mental, Psicopatologia e Atenção Psicossocial.</p><p>Minha experiência na clínica inclui atendimentos presenciais e online. Ofereço um espaço seguro e acolhedor para cada pessoa que busca autoconhecimento, superação e crescimento.</p><p>Acredito que cada pessoa carrega em si um potencial único para construir uma vida mais autêntica e plena. Meu trabalho é caminhar ao seu lado nesse processo.</p></div></div><div class="credentials"><div><strong>Formação</strong><span>FACSETE · Psicologia</span></div><div><strong>Especializações</strong><span>Psicologia Clínica<br>Saúde Mental e Psicopatologia</span></div><div><strong>Registro profissional</strong><span>CRP 04/73061</span></div></div></section>
+    <section class="section about shell" id="sobre"><div class="section-label">01 <span>Sobre mim</span></div><div class="about-grid"><div><h2>Um caminho feito de presença, escuta e <em>humanidade.</em></h2></div><div class="about-photo"><img src="assets/marina-retrato.webp" srcset="assets/marina-retrato-450.webp 450w, assets/marina-retrato.webp 900w" sizes="(max-width: 800px) 100vw, 30vw" alt="Marina Borges, psicóloga" width="900" height="1600" loading="lazy" decoding="async"></div><div class="about-text"><p>Olá! Sou Marina Borges, psicóloga, formada pela Faculdade Sete Lagoas — FACSETE e pós-graduada em Psicologia Clínica e em Saúde Mental, Psicopatologia e Atenção Psicossocial.</p><p>Minha experiência na clínica inclui atendimentos presenciais e online. Ofereço um espaço seguro e acolhedor para cada pessoa que busca autoconhecimento, superação e crescimento.</p><p>Acredito que cada pessoa carrega em si um potencial único para construir uma vida mais autêntica e plena. Meu trabalho é caminhar ao seu lado nesse processo.</p></div></div><div class="credentials"><div><strong>Formação</strong><span>FACSETE · Psicologia</span></div><div><strong>Especializações</strong><span>Psicologia Clínica<br>Saúde Mental e Psicopatologia</span></div><div><strong>Registro profissional</strong><span>CRP 04/73061</span></div></div></section>
 
-    <section class="section approach" id="abordagem"><div class="shell"><div class="section-label light">02 <span>Minha abordagem</span></div><div class="approach-grid"><h2>Você não é um diagnóstico.<br><em>Você é uma história.</em></h2><div><p>Atuo pela abordagem Existencial-Humanista, com a Terapia Centrada na Pessoa como uma de minhas referências.</p><p>O atendimento considera sua singularidade, seus valores, suas escolhas e o momento de vida que você está atravessando. Não há fórmulas prontas: o processo é construído com diálogo genuíno, escuta ativa e respeito.</p><a class="light-link whatsapp-link" href="#">Agendar atendimento pelo WhatsApp <span class="arrow">↗</span></a></div></div></div></section>
+    <section class="section approach" id="abordagem"><div class="shell"><div class="section-label light">02 <span>Minha abordagem</span></div><div class="approach-grid"><h2>Você não é um diagnóstico.<br><em>Você é uma história.</em></h2><div><p>Atuo pela abordagem Existencial-Humanista, com a Terapia Centrada na Pessoa como uma de minhas referências.</p><p>O atendimento considera sua singularidade, seus valores, suas escolhas e o momento de vida que você está atravessando. Não há fórmulas prontas: o processo é construído com diálogo genuíno, escuta ativa e respeito.</p><a class="light-link whatsapp-link" href="https://wa.me/5531998828772?text=Ol%C3%A1%2C%20Marina%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20presencial%20ou%20online.">Agendar atendimento pelo WhatsApp <span class="arrow" aria-hidden="true">↗</span></a></div></div></div></section>
 
-    <section class="visual-section"><div class="shell visual-grid"><div class="visual-photo"><img src="assets/marina-online.webp" alt="Marina Borges em atendimento online"></div><div class="visual-copy"><div class="section-label">Atendimento <span>Presencial e online</span></div><h2>Um cuidado que acompanha o seu <em>momento de vida.</em></h2><p>Você pode ser atendido presencialmente em Sete Lagoas ou online, de onde estiver. O mais importante é encontrar um formato que faça sentido para você.</p><a class="text-link" href="#contato">Ver informações de atendimento <span>↓</span></a></div></div></section>
+    <section class="visual-section"><div class="shell visual-grid"><div class="visual-photo"><img src="assets/marina-online.webp" srcset="assets/marina-online-640.webp 640w, assets/marina-online.webp 1024w" sizes="(max-width: 800px) 100vw, 55vw" alt="Marina Borges em atendimento online" width="1024" height="1537" loading="lazy" decoding="async"></div><div class="visual-copy"><div class="section-label">Atendimento <span>Presencial e online</span></div><h2>Um cuidado que acompanha o seu <em>momento de vida.</em></h2><p>Você pode ser atendido presencialmente em Sete Lagoas ou online, de onde estiver. O mais importante é encontrar um formato que faça sentido para você.</p><a class="text-link" href="#contato">Ver informações de atendimento <span aria-hidden="true">↓</span></a></div></div></section>
 
     <section class="section focus shell"><div class="section-label">03 <span>O que pode ser trabalhado</span></div><div class="focus-header"><h2>Tem algo dentro de você pedindo <em>atenção?</em></h2><p>A terapia pode ser um lugar para compreender o que você sente, elaborar experiências e encontrar novas possibilidades.</p></div><div class="focus-grid"><article class="focus-card"><span>01</span><h3>Ansiedade</h3><p>Para compreender os pensamentos e emoções que têm ocupado espaço demais.</p><span class="arrow">↗</span></article><article class="focus-card"><span>02</span><h3>Fases de mudança</h3><p>Apoio para atravessar transições, escolhas e novos momentos da vida.</p><span class="arrow">↗</span></article><article class="focus-card"><span>03</span><h3>Relacionamentos</h3><p>Um espaço para olhar com cuidado para vínculos, limites e conflitos.</p><span class="arrow">↗</span></article><article class="focus-card"><span>04</span><h3>Autoconhecimento</h3><p>Reflexões para viver de forma mais autêntica e conectada aos seus valores.</p><span class="arrow">↗</span></article></div></section>
 
     <section class="section audience"><div class="shell"><div class="section-label">04 <span>Para quem é a terapia</span></div><div class="audience-grid"><h2>Você não precisa esperar uma crise para <em>pedir apoio.</em></h2><div><p class="hero-text">A terapia pode ser para quem deseja se compreender melhor, lidar com mudanças, cuidar dos relacionamentos ou simplesmente encontrar um espaço de escuta.</p><div class="audience-list"><div class="audience-item">Quem busca autoconhecimento</div><div class="audience-item">Quem vive uma fase de mudança</div><div class="audience-item">Quem enfrenta conflitos internos</div><div class="audience-item">Quem deseja cuidar da saúde mental</div></div></div></div></div></section>
 
-    <section class="process"><div class="shell process-grid"><div><div class="section-label">05 <span>Como funciona</span></div><h2>Começar pode ser mais simples do que parece.</h2><p>Você não precisa ter todas as respostas para dar o primeiro passo. Uma conversa pode ser o começo.</p><p><strong>Online e presencial</strong><br>De segunda a sexta-feira<br>Das 09h às 21h · Horário de Brasília</p><a class="button button-dark whatsapp-link" href="#">Agendar atendimento pelo WhatsApp <span class="arrow">↗</span></a></div><div class="steps"><div><b>01</b><span>Entre em contato pelo WhatsApp</span></div><div><b>02</b><span>Conheça as opções de horário e formato</span></div><div><b>03</b><span>Escolha o melhor caminho para você</span></div></div></div></section>
+    <section class="process"><div class="shell process-grid"><div><div class="section-label">05 <span>Como funciona</span></div><h2>Começar pode ser mais simples do que parece.</h2><p>Você não precisa ter todas as respostas para dar o primeiro passo. Uma conversa pode ser o começo.</p><p><strong>Online e presencial</strong><br>De segunda a sexta-feira<br>Das 09h às 21h · Horário de Brasília</p><a class="button button-dark whatsapp-link" href="https://wa.me/5531998828772?text=Ol%C3%A1%2C%20Marina%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20presencial%20ou%20online.">Agendar atendimento pelo WhatsApp <span class="arrow" aria-hidden="true">↗</span></a></div><div class="steps"><div><b>01</b><span>Entre em contato pelo WhatsApp</span></div><div><b>02</b><span>Conheça as opções de horário e formato</span></div><div><b>03</b><span>Escolha o melhor caminho para você</span></div></div></div></section>
 
-    <section class="section faq shell" id="duvidas"><div class="section-label">06 <span>Perguntas frequentes</span></div><div class="faq-grid"><h2>Talvez sua dúvida já esteja <em>aqui.</em></h2><div><details><summary>Qual é a abordagem utilizada?<span>+</span></summary><p>A atuação é orientada pela perspectiva Existencial-Humanista, com a Terapia Centrada na Pessoa como uma das referências. O processo é construído de forma individualizada.</p></details><details><summary>O atendimento pode ser online?<span>+</span></summary><p>Sim. Marina realiza atendimentos presenciais em Sete Lagoas e também online, para pessoas em diferentes localidades.</p></details><details><summary>Como funciona a primeira sessão?<span>+</span></summary><p>O primeiro encontro é um momento de acolhimento e conversa, para você apresentar o que está vivendo e conhecer a forma de trabalho da Marina.</p></details><details><summary>Qual é a duração e a frequência dos encontros?<span>+</span></summary><p>A duração e a frequência são combinadas de acordo com as necessidades de cada processo. Entre em contato para consultar os detalhes.</p></details><details><summary>Como consultar valores e horários?<span>+</span></summary><p>Envie uma mensagem pelo WhatsApp. Marina poderá informar a disponibilidade atual, os valores e as modalidades de atendimento.</p></details><details><summary>O atendimento psicológico é sigiloso?<span>+</span></summary><p>Sim. O sigilo profissional faz parte do cuidado psicológico e é respeitado conforme as normas éticas da profissão.</p></details></div></div></section>
+    <section class="section faq shell" id="duvidas"><div class="section-label">06 <span>Perguntas frequentes</span></div><div class="faq-grid"><h2>Talvez sua dúvida já esteja <em>aqui.</em></h2><div><details><summary>Qual é a abordagem utilizada?<span aria-hidden="true">+</span></summary><p>A atuação é orientada pela perspectiva Existencial-Humanista, com a Terapia Centrada na Pessoa como uma das referências. O processo é construído de forma individualizada.</p></details><details><summary>O atendimento pode ser online?<span aria-hidden="true">+</span></summary><p>Sim. Marina realiza atendimentos presenciais em Sete Lagoas e também online, para pessoas em diferentes localidades.</p></details><details><summary>Como funciona a primeira sessão?<span aria-hidden="true">+</span></summary><p>O primeiro encontro é um momento de acolhimento e conversa, para você apresentar o que está vivendo e conhecer a forma de trabalho da Marina.</p></details><details><summary>Qual é a duração e a frequência dos encontros?<span aria-hidden="true">+</span></summary><p>A duração e a frequência são combinadas de acordo com as necessidades de cada processo. Entre em contato para consultar os detalhes.</p></details><details><summary>Como consultar valores e horários?<span aria-hidden="true">+</span></summary><p>Envie uma mensagem pelo WhatsApp. Marina poderá informar a disponibilidade atual, os valores e as modalidades de atendimento.</p></details><details><summary>O atendimento psicológico é sigiloso?<span aria-hidden="true">+</span></summary><p>Sim. O sigilo profissional faz parte do cuidado psicológico e é respeitado conforme as normas éticas da profissão.</p></details></div></div></section>
 
-    <section class="section contact" id="contato"><div class="shell"><div class="section-label">07 <span>Contato e localização</span></div><div class="contact-grid"><h2>Vamos conversar sobre o que você está vivendo?</h2><div class="contact-list"><div><strong>WhatsApp</strong><a class="whatsapp-link" href="#">(31) 99882-8772</a></div><div><strong>E-mail</strong><a href="mailto:marinaborgespsico@gmail.com">marinaborgespsico@gmail.com</a></div><div><strong>Instagram</strong><a href="https://www.instagram.com/psimarinaborgess/" target="_blank" rel="noopener">@psimarinaborgess</a></div><div><strong>Atendimento</strong><span>Segunda a sexta<br>09h às 21h · Brasília</span></div><div><strong>Endereço</strong><span>Rua Monsenhor Messias, 322<br>Centro · Sala 204 · Sete Lagoas/MG</span></div><div><strong>Registro</strong><span>CRP 04/73061</span></div></div></div></div></section>
+    <section class="section contact" id="contato"><div class="shell"><div class="section-label">07 <span>Contato e localização</span></div><div class="contact-grid"><h2>Vamos conversar sobre o que você está vivendo?</h2><div class="contact-list"><div><strong>WhatsApp</strong><a class="whatsapp-link" href="https://wa.me/5531998828772?text=Ol%C3%A1%2C%20Marina%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20presencial%20ou%20online.">(31) 99882-8772</a></div><div><strong>E-mail</strong><a href="mailto:marinaborgespsico@gmail.com">marinaborgespsico@gmail.com</a></div><div><strong>Instagram</strong><a href="https://www.instagram.com/psimarinaborgess/" target="_blank" rel="noopener">@psimarinaborgess</a></div><div><strong>Atendimento</strong><span>Segunda a sexta<br>09h às 21h · Brasília</span></div><div><strong>Endereço</strong><span>Rua Monsenhor Messias, 322<br>Centro · Sala 204 · Sete Lagoas/MG</span></div><div><strong>Registro</strong><span>CRP 04/73061</span></div></div></div></div></section>
 
-    <section class="final-cta"><div class="shell"><p class="eyebrow"><span class="dot"></span> Um passo de cada vez</p><h2>Dar o primeiro passo pode começar com uma <em>conversa.</em></h2><a class="button button-light whatsapp-link" href="#">Agendar atendimento pelo WhatsApp <span class="arrow">↗</span></a><p class="emergency">O atendimento psicológico não substitui serviços de emergência. Em situações urgentes, procure o serviço de saúde mais próximo.</p></div></section>
-    <section class="privacy" id="privacidade"><div class="shell"><strong>Privacidade e sigilo</strong><p>As informações compartilhadas no contato são utilizadas apenas para retorno sobre o atendimento psicológico. O atendimento é realizado com respeito ao sigilo profissional. Esta página não substitui serviços de emergência.</p></div></section>
-    <footer class="footer shell"><a class="brand" href="#inicio"><img src="assets/logo-marina.webp" alt="Marina Borges Psicóloga"></a><p>Rua Monsenhor Messias, 322 · Centro<br>Sala 204 · Sete Lagoas · MG · CEP 35700-041<br>Online e presencial · Seg. a sex., 09h às 21h</p><div><a class="whatsapp-link" href="#">WhatsApp <span class="arrow">↗</span></a><a href="mailto:marinaborgespsico@gmail.com">marinaborgespsico@gmail.com</a><a href="https://www.instagram.com/psimarinaborgess/" target="_blank" rel="noopener">Instagram <span class="arrow">↗</span></a><small>CRP 04/73061</small></div><div class="copyright">© 2026 Marina Borges Psicóloga<br><a href="#privacidade">Política de privacidade</a></div></footer>
-    <a class="whatsapp-float whatsapp-link" href="#" aria-label="Agendar atendimento pelo WhatsApp">WhatsApp <span class="arrow">↗</span></a>
+    <section class="final-cta"><div class="shell"><p class="eyebrow"><span class="dot" aria-hidden="true"></span> Um passo de cada vez</p><h2>Dar o primeiro passo pode começar com uma <em>conversa.</em></h2><a class="button button-light whatsapp-link" href="https://wa.me/5531998828772?text=Ol%C3%A1%2C%20Marina%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20presencial%20ou%20online.">Agendar atendimento pelo WhatsApp <span class="arrow" aria-hidden="true">↗</span></a><p class="emergency">O atendimento psicológico não substitui serviços de emergência. Em situações urgentes, procure o serviço de saúde mais próximo.</p></div></section>
+    <section class="privacy" id="privacidade"><div class="shell"><h2>Privacidade e sigilo</h2><p>As informações compartilhadas no contato são utilizadas apenas para retorno sobre o atendimento psicológico. O atendimento é realizado com respeito ao sigilo profissional. Esta página não substitui serviços de emergência.</p></div></section>
   </main>
-  <script>
-    const whatsappNumber = '5531998828772';
-    const whatsappMessage = 'Olá, Marina! Gostaria de saber mais sobre o atendimento psicológico presencial ou online.';
-    const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
-    document.querySelectorAll('.whatsapp-link').forEach((link) => {
-      link.href = whatsappUrl;
-    });
-  </script>
+  <footer class="footer shell"><a class="brand" href="#inicio"><img src="assets/logo-marina.webp" alt="Marina Borges Psicóloga" width="500" height="128" loading="lazy" decoding="async"></a><p>Rua Monsenhor Messias, 322 · Centro<br>Sala 204 · Sete Lagoas · MG · CEP 35700-041<br>Online e presencial · Seg. a sex., 09h às 21h</p><div><a class="whatsapp-link" href="https://wa.me/5531998828772?text=Ol%C3%A1%2C%20Marina%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20presencial%20ou%20online.">WhatsApp <span class="arrow" aria-hidden="true">↗</span></a><a href="mailto:marinaborgespsico@gmail.com">marinaborgespsico@gmail.com</a><a href="https://www.instagram.com/psimarinaborgess/" target="_blank" rel="noopener">Instagram <span class="arrow" aria-hidden="true">↗</span></a><small>CRP 04/73061</small></div><div class="copyright">© 2026 Marina Borges Psicóloga<br><a href="#privacidade">Política de privacidade</a></div></footer>
+  <a class="whatsapp-float whatsapp-link" href="https://wa.me/5531998828772?text=Ol%C3%A1%2C%20Marina%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico%20presencial%20ou%20online." aria-label="Agendar atendimento pelo WhatsApp">WhatsApp <span class="arrow" aria-hidden="true">↗</span></a>
 </body>
 </html>
